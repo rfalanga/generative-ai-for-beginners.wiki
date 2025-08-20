@@ -13,4 +13,4 @@ Because much of this is information I've never known about before, I'll go throu
 
 This module is the first one which is interactive. It uses VS Code. I started to clone it to my desktop's D: drive but soon realized that it would take a VERY long time to clone it and it would also take up a lot of disk space on my D: drive. I have a large D: (2 TB), but still I didn't want to wait potentially hours to clone it. I estimate that it would take up several GB of storage on my D:. And one last thing, my D: drive is a hard drive, it is not a SSD. So, I stopped it cloning that repo.
 
-Using the GitHub Repository Size Chrome extension I've learned that this repo in my rfalanga account is 5.47 GB in size.
+Using the GitHub Repo Size Chrome extension, I've learned that this repo in my rfalanga account is 5.47 GB in size.
